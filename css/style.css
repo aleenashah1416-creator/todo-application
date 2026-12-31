@@ -223,3 +223,106 @@ footer {
     margin-top: 40px;
     font-size: 14px;
 }
+/* Tablet Responsive Design */
+@media screen and (max-width: 768px) {
+
+    main {
+        max-width: 100%;
+        margin: 25px auto;
+        padding: 0 15px;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    .add-task,
+    .task-section {
+        padding: 20px;
+    }
+
+    .task-item {
+        gap: 10px;
+    }
+
+}
+
+/* Mobile Responsive Design */
+@media screen and (max-width: 576px) {
+
+    header {
+        padding: 25px 15px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    header p {
+        font-size: 13px;
+    }
+
+    main {
+        margin: 20px auto;
+        padding: 0 12px;
+    }
+
+    .add-task,
+    .task-section {
+        padding: 17px;
+        border-radius: 10px;
+    }
+
+    h2 {
+        font-size: 19px;
+    }
+
+    /* Form fields vertically stacked */
+    form {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    form button {
+        grid-column: 1;
+    }
+
+    /* Filter Buttons */
+    .filters {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 7px;
+    }
+
+    .filters button {
+        flex: 1;
+        padding: 9px 10px;
+        font-size: 12px;
+    }
+
+    /* Task Items */
+    .task-item {
+        flex-wrap: wrap;
+        gap: 10px;
+        padding: 13px;
+    }
+
+    .task-info {
+        min-width: 0;
+    }
+
+    .task-info h3 {
+        font-size: 14px;
+    }
+
+    .task-item button {
+        font-size: 12px;
+        padding: 7px 10px;
+    }
+
+    footer {
+        font-size: 12px;
+        padding: 17px;
+    }
+
+}
